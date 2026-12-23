@@ -62,19 +62,30 @@ figcaption { margin-top: .7rem; color: #9aa5b8; font-size: .85rem; }
 
 .navy { background: var(--navy); color: #fff; }
 .columns { display: grid; gap: 3rem; margin-top: 2.75rem; }
-.columns h3 { padding-bottom: .9rem; border-bottom: 2px solid var(--neon); }
+.columns h3 { padding-bottom: .9rem; border-bottom: 3px solid var(--neon); }
 dl, dd { margin: 0; }
-.columns dl div { padding-block: 1.15rem; border-bottom: 1px solid #28406f; }
+.columns dl div { padding-block: 1.15rem; border-bottom: 1px solid var(--line); }
 .columns dt { font-weight: 700; }
-.columns dd { margin-top: .3rem; color: #c3cfe6; }
+.columns dd { margin-top: .3rem; color: var(--muted); }
 
 .split { display: grid; align-items: center; gap: 2.5rem; }
-.ledger dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid var(--line); }
+.ledger dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid #28406f; }
 .ledger dd { font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.ledger .total { border-bottom: 2px solid var(--ink); font-weight: 700; }
+.ledger .total { border-bottom: 2px solid var(--neon); font-weight: 700; }
 .ledger .total dd { font-size: clamp(1.6rem, 5vw, 2.3rem); line-height: 1.1; }
-.ledger .open { border: 0; color: var(--blue); }
-.ledger p { margin: .2rem 0 0; color: var(--muted); font-size: .85rem; }
+.ledger .open { border: 0; color: #6fd6ff; }
+.ledger p { margin: .2rem 0 0; color: #c3cfe6; font-size: .85rem; }
+
+.checks { margin: 1.6rem 0 0; padding: 0; list-style: none; }
+.checks li { position: relative; padding: .45rem 0 .45rem 2rem; }
+.checks li::before { content: ''; position: absolute; left: .3rem; top: .85rem; width: .5rem; height: .85rem; border: solid var(--neon); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.dark { background: var(--black); color: #fff; }
+.dark .lead { color: #c3cbd9; }
+.tag { display: inline-block; margin: 0 0 1rem; padding: .2rem .8rem; border: 1px solid var(--neon); border-radius: 99px; color: var(--neon); font-size: .92rem; font-weight: 700; }
+.chat { display: grid; gap: .7rem; padding: 1.25rem; border: 1px solid #25304a; border-radius: 10px; background: #0b0f18; }
+.chat p { justify-self: start; max-width: 85%; margin: 0; padding: .7rem 1rem; border-radius: 4px 14px 14px; background: #1b2130; line-height: 1.45; }
+.chat .reply { justify-self: end; border-radius: 14px 4px 14px 14px; background: var(--neon); color: #00131f; }
+.chat small { display: block; margin-top: .3rem; font-size: .82rem; font-weight: 700; }
 
 .faq { align-items: start; padding-top: 0; }
 details { border-bottom: 1px solid var(--line); }
