@@ -101,3 +101,9 @@ footer { display: flex; justify-content: space-between; gap: 1rem; padding: 1.25
   @keyframes arrive { from { opacity: 0; transform: translateY(-10px); } }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.top a { white-space: nowrap; flex: none; }
+@media (max-width: 22rem) {
+  h1 { font-size: 1.9rem; }
+  .brand { font-size: 1.05rem; }
+  .top .nav-cta { padding-inline: .7rem; font-size: .95rem; }
+}
