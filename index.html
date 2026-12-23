@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barber Flow</title>
+  <meta name="description" content="Agenda online, recebimentos e comissões da sua barbearia em um só lugar.">
+  <meta property="og:title" content="Barber Flow">
+  <meta property="og:description" content="Agenda online, recebimentos e comissões da sua barbearia em um só lugar.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#050608">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050608'/%3E%3Cpath d='M8 24 16 8h8l-8 16z' fill='%2300b7ff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#inicio">Barber Flow</a>
+    <nav aria-label="Principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="nav-cta" data-whatsapp href="https://wa.me/5535998765277" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div>
+        <h1>Mais tempo para cuidar de cada cliente.</h1>
+        <p>O cliente marca pelo celular, a agenda se organiza e você vê o que entrou, o que saiu e quanto cada barbeiro tem a receber.</p>
+        <div class="actions">
+          <a class="button" data-whatsapp href="https://wa.me/5535998765277" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+          <a class="button ghost" href="#como-funciona">Ver como funciona</a>
+        </div>
+      </div>
+      <figure>
+        <div class="board" id="board" role="img" aria-label="Exemplo de agenda do dia com três barbeiros e os horários de cada cliente"></div>
+        <figcaption>Agenda de exemplo, com nomes fictícios.</figcaption>
+      </figure>
+    </section>
+    <div class="pole" aria-hidden="true"></div>
+
+    <section class="light" id="como-funciona">
+      <h2>Do horário marcado ao repasse do barbeiro</h2>
+      <p class="lead">Um atendimento de exemplo, do começo ao fim, sem caderno e sem planilha.</p>
+      <ol class="steps">
+        <li>
+          <h3>O cliente marca</h3>
+          <p>Marcos escolhe o barbeiro, os serviços e um horário livre na página da barbearia.</p>
+          <div class="receipt"><span>Corte e barba</span><strong>R$ 80,00</strong></div>
+        </li>
+        <li>
+          <h3>Você conclui e recebe</h3>
+          <p>Ele pagou uma parte no Pix e outra em dinheiro. As duas ficam registradas no atendimento.</p>
+          <div class="receipt"><span>Pix R$ 50 + dinheiro R$ 30</span><strong>R$ 80,00</strong></div>
+        </li>
+        <li>
+          <h3>A comissão já sai calculada</h3>
+          <p>O percentual de cada serviço é seu. Quitou o atendimento, o valor fica liberado para repasse.</p>
+          <div class="receipt"><span>Comissão de 40%</span><strong>R$ 32,00</strong></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="navy" id="recursos">
+      <h2>Menos mensagem para responder, mais controle do dia</h2>
+      <div class="columns">
+        <div>
+          <h3>Para o seu cliente</h3>
+          <dl>
+            <div><dt>Horários de verdade</dt><dd>A página mostra só o que está livre na jornada de cada barbeiro.</dd></div>
+            <div><dt>Preço e duração antes de confirmar</dt><dd>O cliente sabe quanto vai pagar e quanto tempo vai levar.</dd></div>
+            <div><dt>Remarca e cancela sozinho</dt><dd>Até o começo do atendimento, sem precisar te chamar.</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Para você</h3>
+          <dl>
+            <div><dt>Agenda por dia e por unidade</dt><dd>Inclua quem chegou sem marcar, remarque, cancele e conclua pelo celular.</dd></div>
+            <div><dt>Sem dois clientes no mesmo horário</dt><dd>Se duas pessoas tentam o mesmo barbeiro ao mesmo tempo, só uma reserva é confirmada.</dd></div>
+            <div><dt>Folgas, jornadas e serviços</dt><dd>Defina quando cada profissional trabalha e o que ele atende.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="light split">
+      <div>
+        <h2>Agenda cheia e caixa claro</h2>
+        <p class="lead">Veja cada unidade por período: o que foi recebido, as despesas pagas e o que ainda falta receber de atendimentos já feitos.</p>
+      </div>
+      <div class="ledger">
+        <dl aria-label="Exemplo de resumo financeiro">
+          <div><dt>Recebido</dt><dd>R$ 4.860,00</dd></div>
+          <div><dt>Despesas pagas</dt><dd>− R$ 1.240,00</dd></div>
+          <div class="total"><dt>Resultado de caixa</dt><dd>R$ 3.620,00</dd></div>
+          <div class="open"><dt>Ainda a receber</dt><dd>R$ 180,00</dd></div>
+        </dl>
+        <p>Valores de exemplo.</p>
+      </div>
+    </section>
+
+    <section class="light split faq" id="duvidas">
+      <h2>Dúvidas comuns</h2>
+      <div>
+        <details><summary>Já posso usar na minha barbearia?</summary><p>O Barber Flow está em fase piloto, com poucas barbearias parceiras. Chame no WhatsApp para conversar com a gente.</p></details>
+        <details><summary>Meu cliente precisa baixar aplicativo?</summary><p>Não. Ele abre o link da sua barbearia no navegador do celular, entra com a conta dele e confirma o horário.</p></details>
+        <details><summary>O cliente paga pelo site?</summary><p>Não. O pagamento continua direto com a barbearia, em Pix, dinheiro, débito ou crédito. Você registra o que recebeu.</p></details>
+        <details><summary>Tenho mais de uma unidade. Funciona?</summary><p>Sim. Cada unidade tem a própria agenda, equipe, serviços e financeiro.</p></details>
+      </div>
+    </section>
+
+    <div class="pole" aria-hidden="true"></div>
+    <section class="closing">
+      <h2>Sua cadeira cheia, sua cabeça livre.</h2>
+      <p>Estamos começando com poucas barbearias, de perto.</p>
+      <a class="button" data-whatsapp href="https://wa.me/5535998765277" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><span>Barber Flow</span><a href="#inicio">Voltar ao topo</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
