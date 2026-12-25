@@ -23,7 +23,7 @@ section { padding: clamp(3.5rem, 8vw, 6.5rem) var(--gutter); }
 .top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; padding-inline: var(--gutter); background: var(--black); color: #fff; border-bottom: 1px solid #1d2330; }
 .top a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .brand { font-size: 1.2rem; font-weight: 800; font-stretch: 115%; }
-.top nav { display: flex; gap: 1.75rem; }
+.top nav { display: flex; gap: clamp(1rem, 2.2vw, 1.75rem); }
 .top nav a:not(.nav-cta) { display: none; }
 .top nav a:hover { color: var(--neon); }
 .top .nav-cta { padding-inline: 1.1rem; border: 1px solid var(--neon); border-radius: 6px; color: var(--neon); font-weight: 700; }
@@ -81,7 +81,6 @@ dl, dd { margin: 0; }
 .checks li::before { content: ''; position: absolute; left: .3rem; top: .85rem; width: .5rem; height: .85rem; border: solid var(--neon); border-width: 0 3px 3px 0; transform: rotate(45deg); }
 .dark { background: var(--black); color: #fff; }
 .dark .lead { color: #c3cbd9; }
-.tag { display: inline-block; margin: 0 0 1rem; padding: .2rem .8rem; border: 1px solid var(--neon); border-radius: 99px; color: var(--neon); font-size: .92rem; font-weight: 700; }
 .chat { display: grid; gap: .7rem; padding: 1.25rem; border: 1px solid #25304a; border-radius: 10px; background: #0b0f18; }
 .chat p { justify-self: start; max-width: 85%; margin: 0; padding: .7rem 1rem; border-radius: 4px 14px 14px; background: #1b2130; line-height: 1.45; }
 .chat .reply { justify-self: end; border-radius: 14px 4px 14px 14px; background: var(--neon); color: #00131f; }
