@@ -71,7 +71,7 @@ dl, dd { margin: 0; }
 .split { display: grid; align-items: center; gap: 2.5rem; }
 .ledger dl div { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: .9rem; border-bottom: 1px solid #28406f; }
 .ledger dd { font-size: 1.15rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.ledger .total { border-bottom: 2px solid var(--neon); font-weight: 700; }
+.ledger .total { flex-wrap: wrap; gap: .2rem 1rem; border-bottom: 2px solid var(--neon); font-weight: 700; }
 .ledger .total dd { font-size: clamp(1.5rem, 2.6vw, 2.3rem); line-height: 1.1; }
 .ledger .open { border: 0; color: #6fd6ff; }
 .ledger p { margin: .2rem 0 0; color: #c3cfe6; font-size: .85rem; }
